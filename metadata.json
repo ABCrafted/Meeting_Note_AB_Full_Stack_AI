@@ -1,0 +1,6 @@
+{
+  "name": "Meeting Prep Assistant",
+  "description": "An AI-powered dashboard that converts raw meeting transcripts and notes into structured briefings containing overviews, talking points, risk assessments, and actionable checklists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
